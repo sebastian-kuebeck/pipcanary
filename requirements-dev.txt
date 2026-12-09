@@ -1,11 +1,11 @@
 # Runtime
-virtualenv~=21.2.0
+virtualenv>=21.2.4
 
 # Build
 build~=1.4.0
 
 # Formatting
-black~=26.3.1
+black~=26.10.1
 
 # Validation
 ruff<=0.15.10
@@ -35,6 +35,7 @@ sphinx-rtd-theme<=3.1.0
 
 # Security
 pip>=26.2.0
+filelock>=4.3.0
 
 # QA
 coverage>=7.16.0
